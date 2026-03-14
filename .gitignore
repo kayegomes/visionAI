@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# AI Models (Tasks are large and auto-downloaded)
+models/*.task
+!models/*.pkl
+
+# IDE / Meta
+.vscode/
+.idea/
+.gemini/
+.DS_Store
+*.log

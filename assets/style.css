@@ -1,0 +1,21 @@
+/* VisionAI Custom Styles */
+.main {
+    background-color: #0e1117;
+}
+.stApp {
+    color: #ffffff;
+}
+h1 {
+    color: #00f2fe;
+    text-align: center;
+    font-family: 'Outfit', sans-serif;
+}
+.status-box {
+    padding: 10px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #00f2fe 0%, #4facfe 100%);
+    color: black;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+}
